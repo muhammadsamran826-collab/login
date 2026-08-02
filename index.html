@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Login</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- Falling Leaves -->
+    <div class="leaves">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Bike -->
+    <div class="bike">
+        <img src="Screenshot_2026-08-02_215312-removebg-preview.png" alt="">
+    </div>
+
+    <!-- Login Box -->
+
+    <div class="container">
+
+        <form id="loginForm">
+
+            <h1>Sign In</h1>
+
+            <div class="input-box">
+                <i class="fa-solid fa-user"></i>
+                <input
+                type="text"
+                id="username"
+                placeholder="Username"
+                required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required>
+            </div>
+
+            <p id="error"></p>
+
+            <button type="submit">
+                Login
+            </button>
+
+            <div class="links">
+
+                <a href="#">
+                    Forgot Password
+                </a>
+
+                <a href="#">
+                    Signup
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

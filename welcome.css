@@ -1,0 +1,246 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+        45deg,
+        #ff512f,
+        #dd2476,
+        #24c6dc,
+        #514a9d
+    );
+
+    background-size:400% 400%;
+
+    animation:backgroundMove 10s infinite alternate;
+
+}
+
+
+
+/* Background Animation */
+
+
+@keyframes backgroundMove{
+
+
+0%{
+
+    background-position:left top;
+
+}
+
+
+100%{
+
+    background-position:right bottom;
+
+}
+
+
+}
+
+
+
+/* Welcome Box */
+
+
+.welcome-box{
+
+    width:450px;
+
+    padding:50px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:0 0 40px rgba(0,0,0,0.4);
+
+}
+
+
+
+.welcome-box h1{
+
+    color:white;
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+    animation:glow 2s infinite alternate;
+
+}
+
+
+
+.welcome-box p{
+
+    color:white;
+
+    font-size:18px;
+
+    margin-bottom:35px;
+
+}
+
+
+
+/* Text Glow */
+
+
+@keyframes glow{
+
+
+from{
+
+    text-shadow:0 0 10px white;
+
+}
+
+
+to{
+
+    text-shadow:
+    0 0 20px yellow,
+    0 0 40px orange;
+
+}
+
+
+}
+
+
+
+/* Button */
+
+
+button{
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:white;
+
+    color:#dd2476;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.1);
+
+    box-shadow:0 0 25px white;
+
+}
+
+
+
+/* Color effect after click */
+
+
+body.active{
+
+    animation:
+    backgroundMove 2s infinite alternate;
+
+}
+
+
+
+/* Mobile */
+
+
+@media(max-width:500px){
+
+
+.welcome-box{
+
+    width:90%;
+
+    padding:30px;
+
+}
+
+
+
+.welcome-box h1{
+
+    font-size:32px;
+
+}
+
+
+}
+.circle{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    width:30px;
+
+    height:30px;
+
+    background:white;
+
+    border-radius:50%;
+
+    opacity:0.7;
+
+    animation:up 5s linear infinite;
+
+}
+
+
+
+@keyframes up{
+
+
+0%{
+
+    transform:translateY(0) scale(1);
+
+}
+
+
+100%{
+
+    transform:translateY(-110vh) scale(2);
+
+}
+
+
+}
